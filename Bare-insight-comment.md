@@ -14,6 +14,28 @@ No one there!
 No thing there!
 
 “Attano pana sabhāvam dhārenti ‘ti dhammā”
+
+
+------
+S: Personally, I wouldn't use the phrase "bare insight". As Sundara points out, "dry insight" would be more literal. When one is quoting Bhikkhu Bodhi, one has to keep his terminology, but I wouldn't highlight this phrase (commonly used) for the title. It's not important however.
+
+The other point I would not stress is the one you add to the heading:
+
+Mundane Jhāna is not necessary for the Buddhist development of insight.
+
+I think the point is that mundane jhāna is not necessary for enlightenment. This was the topic of Jon's post as I recall, not the development of insight. As we know, enlightnement may occur with mundane jhāna having been developed beforehand, with mundane jhāna as proximate condition for enlightenment, after enlightenment or not at all. 
+
+The point is that when enlightenment occurs, the concentration is always of the degree of appanā samāhi, absorption because of the object, no matter This is why we read about ārammana samādhi and lakkhaṇa samādhi, with and without mundane jhāna as condition.
+
+There is a wealth of further information in "Useful Posts" under the following headings:
+
+Jhāna 6 - Mundane & Supramundane, Jhana is Jhana! - see also 'Jhana - two meanings' 
+
+Jhāna 7 & Nibbana- see also 'Jhāna-two meanings', 'Jhāna-vitakka', 'Lokuttara', 'Nibbāna', 'Jhāna as base for insight' 
+
+Jhāna 8 - essential for enlightenment? - see also 'Jhāna & Nibbāna' 
+
+Jhāna 9 - as base for insight & enlightenment - also see 'Jhana & Nibbana' 
 And moreover, they cause to bear their own intrinsic nature, thus they are dhammā!
 
 Just recently l quoted the Bahiya Sutta, and Bahiya as we can see, l believe, was a “sukkhavipassaka”
