@@ -1,3 +1,5 @@
+# Zoom topics
+
 31/7/23 What is bhavana? missing beginning
 
 3/8/23 what is seeing?
@@ -9,10 +11,10 @@
 12/8/23 Drinking
 
 
-Questions
+# Questions
 
 3 reasons for study: Appear well Panna or sati
 
-DSG
+# DSG
 
 Wishing
