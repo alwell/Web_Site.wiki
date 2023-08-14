@@ -1,4 +1,4 @@
-# Zoom topics
+## Zoom topics
 
 31/7/23 What is bhavana? missing beginning
 
@@ -7,6 +7,8 @@
 5/8/23 What is known now?
 
 3 reasons for study
+
+22/7/23 Considering Citta 45 mins
 
 **12/8/23**
 
@@ -20,10 +22,10 @@ lack of confidence
 
 
 
-# Questions
+## Questions
 
 3 reasons for study: Appear well Panna or sati
 
-# DSG
+## DSG
 
 Wishing
